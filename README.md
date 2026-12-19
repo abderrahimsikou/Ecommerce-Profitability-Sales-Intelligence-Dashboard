@@ -1,6 +1,6 @@
 # Ecommerce Profitability & Sales Intelligence Dashboard
 
-## Client Background & Business Problem
+## Business Problem
 
 An e-commerce business that generates consistent monthly sales. However, they face a critical challenge:
 
