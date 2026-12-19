@@ -2,11 +2,9 @@
 
 ## Client Background & Business Problem
 
-The client owns an e-commerce store that generates consistent monthly sales. However, they face a critical challenge:
+An e-commerce business that generates consistent monthly sales. However, they face a critical challenge:
 
-"I feel like I'm driving blindfolded. Sales are coming in, but I have no idea where the profits are going."
-
-The available data was massive and scattered: sales transactions, competitor prices, shipping costs, product ratings, seasons, and holidays. Despite having all this data, the client lacked clarity on:
+The available data was massive and scattered: sales transactions, competitor prices, shipping costs, product ratings, seasons, and holidays. Despite having all this data, the business lacked clarity on:
 
 - Which products generate real profit after deducting shipping costs?
 
@@ -14,7 +12,7 @@ The available data was massive and scattered: sales transactions, competitor pri
 
 - Where are profits being silently "leaked"?
 
-The client needed to transform raw numbers into clear, actionable business decisions.
+The business needed to transform raw numbers into clear, actionable business decisions.
 
 ## 🎯 Project Objective
 
